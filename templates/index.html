@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Python Sederhana</title>
+    <style>
+        /* Sedikit CSS agar tampilan lebih rapi */
+        body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+        form { display: inline-block; border: 1px solid #ccc; padding: 20px; border-radius: 10px; background-color: #f9f9f9; }
+        input, select { padding: 10px; margin: 5px; }
+        button { padding: 10px 20px; background-color: #28a745; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #218838; }
+        .hasil { margin-top: 20px; font-size: 24px; font-weight: bold; color: #333; }
+        .error { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h2>Kalkulator Web dengan Flask</h2>
+
+    <form method="POST">
+        <input type="number" step="any" name="angka1" placeholder="Angka pertama" required>
+        
+        <select name="operasi">
+            <option value="tambah">+</option>
+            <option value="kurang">-</option>
+            <option value="kali">×</option>
+            <option value="bagi">÷</option>
+        </select>
+
+        <input type="number" step="any" name="angka2" placeholder="Angka kedua" required>
+        
+        <br><br>
+        <button type="submit">Hitung</button>
+    </form>
+
+    {% if hasil is not none %}
+        <div class="hasil">
+            Hasil: {{ hasil }}
+        </div>
+    {% endif %}
+
+    {% if error %}
+        <div class="error">
+            <br>
+            {{ error }}
+        </div>
+    {% endif %}
+
+</body>
+</html>
