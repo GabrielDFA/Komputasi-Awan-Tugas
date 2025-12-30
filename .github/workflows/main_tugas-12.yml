@@ -63,9 +63,9 @@ jobs:
       - name: Login to Azure
         uses: azure/login@v2
         with:
-          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_F6C176CE19CE4F798F6542C08FEFC16A }}
-          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_40D0B47EF3D44212ACA4D4F649913E51 }}
-          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_2FFE56ECFCFA4550A7B8F204A20BAB69 }}
+          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_C66F95BF82AF4F27A87325293D146930 }}
+          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_FEC091F661F54ABB9A90B3B718BA20A3 }}
+          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_8758FEBE686F4F8E8F74B2FEF700153D }}
 
       - name: 'Deploy to Azure Web App'
         uses: azure/webapps-deploy@v3
